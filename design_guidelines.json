@@ -1,0 +1,221 @@
+{
+  "brand": {
+    "name": "Vitalize",
+    "tone": "Energetic, Grounded, Community-Focused, Modern Zen",
+    "description": "A community-driven fitness and wellness platform connecting users with coaches and sessions."
+  },
+  "colors": {
+    "primary": "#0D9488",
+    "primary_dark": "#0F766E",
+    "primary_light": "#ccfbf1",
+    "secondary": "#111827",
+    "accent": "#F59E0B",
+    "background": "#FAFAF9",
+    "surface": "#FFFFFF",
+    "surface_subtle": "#F3F4F6",
+    "text": {
+      "primary": "#1F2937",
+      "secondary": "#4B5563",
+      "muted": "#9CA3AF",
+      "inverted": "#FFFFFF"
+    },
+    "status": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    },
+    "border": "#E5E7EB"
+  },
+  "typography": {
+    "fontFamily": {
+      "heading": "System", 
+      "body": "System"
+    },
+    "sizes": {
+      "xs": 12,
+      "sm": 14,
+      "md": 16,
+      "lg": 18,
+      "xl": 20,
+      "2xl": 24,
+      "3xl": 30,
+      "4xl": 36
+    },
+    "weights": {
+      "regular": "400",
+      "medium": "500",
+      "semibold": "600",
+      "bold": "700"
+    },
+    "styles": {
+      "h1": {
+        "fontSize": 32,
+        "fontWeight": "700",
+        "color": "#111827",
+        "lineHeight": 40
+      },
+      "h2": {
+        "fontSize": 24,
+        "fontWeight": "700",
+        "color": "#1F2937",
+        "lineHeight": 32
+      },
+      "h3": {
+        "fontSize": 20,
+        "fontWeight": "600",
+        "color": "#1F2937",
+        "lineHeight": 28
+      },
+      "body": {
+        "fontSize": 16,
+        "fontWeight": "400",
+        "color": "#4B5563",
+        "lineHeight": 24
+      },
+      "caption": {
+        "fontSize": 12,
+        "fontWeight": "400",
+        "color": "#9CA3AF",
+        "lineHeight": 16
+      }
+    }
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "xl": 32,
+    "2xl": 48,
+    "3xl": 64
+  },
+  "layout": {
+    "containerPadding": 16,
+    "borderRadius": {
+      "sm": 8,
+      "md": 12,
+      "lg": 16,
+      "xl": 24,
+      "full": 9999
+    }
+  },
+  "shadows": {
+    "sm": {
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 1 },
+      "shadowOpacity": 0.05,
+      "shadowRadius": 2,
+      "elevation": 2
+    },
+    "md": {
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 2 },
+      "shadowOpacity": 0.1,
+      "shadowRadius": 4,
+      "elevation": 4
+    },
+    "lg": {
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 4 },
+      "shadowOpacity": 0.1,
+      "shadowRadius": 8,
+      "elevation": 8
+    }
+  },
+  "components": {
+    "button": {
+      "primary": {
+        "backgroundColor": "#0D9488",
+        "borderRadius": 9999,
+        "paddingVertical": 16,
+        "paddingHorizontal": 24,
+        "alignItems": "center",
+        "justifyContent": "center"
+      },
+      "secondary": {
+        "backgroundColor": "#F3F4F6",
+        "borderRadius": 9999,
+        "paddingVertical": 16,
+        "paddingHorizontal": 24,
+        "alignItems": "center",
+        "justifyContent": "center"
+      },
+      "textPrimary": {
+        "color": "#FFFFFF",
+        "fontSize": 16,
+        "fontWeight": "600"
+      },
+      "textSecondary": {
+        "color": "#1F2937",
+        "fontSize": 16,
+        "fontWeight": "600"
+      }
+    },
+    "card": {
+      "backgroundColor": "#FFFFFF",
+      "borderRadius": 16,
+      "padding": 16,
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 2 },
+      "shadowOpacity": 0.05,
+      "shadowRadius": 8,
+      "elevation": 3,
+      "marginBottom": 16
+    },
+    "input": {
+      "backgroundColor": "#F9FAFB",
+      "borderColor": "#E5E7EB",
+      "borderWidth": 1,
+      "borderRadius": 12,
+      "paddingHorizontal": 16,
+      "paddingVertical": 14,
+      "fontSize": 16,
+      "color": "#1F2937"
+    }
+  },
+  "images": {
+    "yoga": [
+      "https://images.unsplash.com/photo-1763403921315-f2ef8697199f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHw0fHx5b2dhJTIwZ3JvdXAlMjBjbGFzcyUyMHN0dWRpb3xlbnwwfHx8fDE3NzIyNjgxMTN8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1761034114082-c2d63456a82a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwzfHx5b2dhJTIwZ3JvdXAlMjBjbGFzcyUyMHN0dWRpb3xlbnwwfHx8fDE3NzIyNjgxMTN8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "crossfit": [
+      "https://images.unsplash.com/photo-1758875569118-ca98d110a1fa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHw0fHxjcm9zc2ZpdCUyMGdyb3VwJTIwZ3ltfGVufDB8fHx8MTc3MjI2ODExNHww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1769693225852-fe8ac902fbb9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxjcm9zc2ZpdCUyMGdyb3VwJTIwZ3ltfGVufDB8fHx8MTc3MjI2ODExNHww&ixlib=rb-4.1.0&q=85"
+    ],
+    "running": [
+      "https://images.unsplash.com/photo-1762169786069-be5b81cd42b9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwxfHxwZW9wbGUlMjBydW5uaW5nJTIwcGFyayUyMG1vcm5pbmd8ZW58MHx8fHwxNzcyMjY4MTE1fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1655897932751-31fc27689f62?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwzfHxwZW9wbGUlMjBydW5uaW5nJTIwcGFyayUyMG1vcm5pbmd8ZW58MHx8fHwxNzcyMjY4MTE1fDA&ixlib=rb-4.1.0&q=85"
+    ],
+    "coaches": [
+      "https://images.unsplash.com/photo-1621787279751-2baabc22d976?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHw0fHxmaXRuZXNzJTIwaW5zdHJ1Y3RvciUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwwfHx8fDE3NzIyNjgxMTZ8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1758599879906-91085de59ccd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwyfHx5b2dhJTIwdGVhY2hlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc3MjI2ODExNnww&ixlib=rb-4.1.0&q=85"
+    ],
+    "community": [
+      "https://images.unsplash.com/photo-1592212263696-01fac0256736?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwzfHxoZWFsdGh5JTIwZm9vZCUyMHNtb290aGllJTIwYm93bHxlbnwwfHx8fDE3NzIyNjgxMTd8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1566461433245-8d817a6611c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHxoZWFsdGh5JTIwZm9vZCUyMHNtb290aGllJTIwYm93bHxlbnwwfHx8fDE3NzIyNjgxMTd8MA&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "THIS IS A REACT NATIVE EXPO APP. DO NOT USE HTML ELEMENTS (div, span, img). USE View, Text, Image, TouchableOpacity, ScrollView, FlatList.",
+    "Use StyleSheet.create({}) for all styles. Do not use Tailwind class names or styled-components.",
+    "Use 'expo-router' for navigation (file-based routing in /app).",
+    "Use '@expo/vector-icons' for icons (e.g., Ionicons, MaterialCommunityIcons).",
+    "Use the colors and spacing defined in this JSON.",
+    "Ensure touch targets are at least 44x44px.",
+    "Use the provided image URLs for mock data.",
+    "Implement 'SafeAreaView' for all screens to handle notches.",
+    "Add 'data-testid' prop to all interactive elements for testing.",
+    "For shadows to work on Android, use the 'elevation' property along with shadowColor/Offset/Opacity/Radius for iOS.",
+    "Mock payments: Just a simple timeout/success modal.",
+    "Auth: Use Context API + Async Storage to persist JWT token."
+  ],
+  "universal_guidelines": [
+    "Create depth through layered design elements with shadows and elevations.",
+    "Every interaction needs feedback - use TouchableOpacity's activeOpacity prop or Pressable states.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Headings: Playfair Display or System Bold. Body: System Regular.",
+    "Never use AI assistant Emoji characters like 🤖🧠 in the UI.",
+    "Prioritize 'Organic Tech' aesthetic: clean lines, rounded corners, nature-inspired colors."
+  ]
+}
