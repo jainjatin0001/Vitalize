@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="0.199" timestamp="2026-02-28T09:16:22.139035+00:00" hostname="agent-env-aaf54cd8-44c3-45af-ad31-448f5f639ad2"><testcase classname="" name="tests.test_vitalize_api" time="0.000"><error message="collection failure">tests/test_vitalize_api.py:9: in &lt;module&gt;
+    BASE_URL = os.environ.get('EXPO_PUBLIC_BACKEND_URL').rstrip('/')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'NoneType' object has no attribute 'rstrip'</error></testcase></testsuite></testsuites>
